@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+
+# --- 环境变量与密钥 ---
+.env
+.env.local
+.env.*.local
+
+# --- IDE 配置（个人开发环境，不提交） ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- 数据库 ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- 日志与临时文件 ---
+*.log
+*.log.*
+hs_err_pid*.log
+replay_pid*.log
+tmp/
+temp/
+
+# --- 操作系统 ---
+.DS_Store
+Thumbs.db
+
+# --- 虚拟环境 ---
+venv/
+.venv/
+env/
